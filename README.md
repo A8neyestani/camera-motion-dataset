@@ -3,7 +3,9 @@
 Experimental datasets for evaluating adaptive camera motion compensation and vision-based structural displacement measurement, including laboratory recordings, experimental metadata, and measurement results under stationary and dynamic conditions.
 # Adaptive Camera Motion Compensation and Displacement Validation
 
-**Experimental dataset and results — IEEE I²MTC 2027** (It will be available once the preprint is published.)
+**Experimental dataset and results — IEEE I²MTC 2027** 
+> [!WARNING]
+> It will be available once the preprint is published.
 
 Arman Neyestani · Francesco Picariello · Antonino Iannuzzo · Lino Cusano · Mauro D’Arco
 
